@@ -51,6 +51,13 @@ entities:
         type: integer
         optional: true
         name: alt
+        mapping:
+          - dps_val: null
+            value_redirect: alt2
+      - id: 12
+        type: integer
+        optional: true
+        name: alt2
   - entity: number
     name: Presence delay
     category: config
